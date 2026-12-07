@@ -1,7 +1,7 @@
 ### Katyzd
 
-Building quiet, practical AI tools and workflows — turning messy daily tasks into clear, verifiable systems.<br>
-做顺手、克制的 AI 产品与工具，把日常里零散的任务沉淀成清晰、可验证的系统。
+Working across multimodal AI creation, product systems, and multi-agent workflows — turning intuition, taste, and experience into clear, verifiable systems.<br>
+长期关注多模态内容生成、产品系统与多智能体协作，习惯把直觉、审美和经验沉淀成清晰、可验证的体系。
 
 ---
 
@@ -17,12 +17,12 @@ AI reading annotations anchored to exact text in Obsidian. Select a passage, ask
 
 #### Focus · 关注方向
 
-- **AI Tools & Workflows · AI 工具与工作流**<br>
-  Lightweight, low-friction tools for reading and daily work.<br>
-  围绕阅读与日常工作，做轻巧、低干扰的实用工具。
-- **Evaluation & Feedback Loops · 效果评测与反馈闭环**<br>
-  Turning subjective quality into repeatable checks.<br>
-  把主观好坏拆成可对照、可复验的标准。
-- **Human-AI Collaboration · 人机协作体验**<br>
-  Designing clear boundaries between automation and human judgment.<br>
-  在自动执行与人的判断之间设计清晰的协作边界。
+- **Multimodal Creation & Production · 多模态内容生成与创作系统**<br>
+  Image, video, music, and narrative — turning generative models from one-off demos into controllable, production-ready systems.<br>
+  图像、视频、音乐与叙事——把生成模型从不稳定的单次尝试，做成可控、可交付的内容生产体系。
+- **Taste & Verifiable Quality · 审美直觉与可验证标准**<br>
+  Translating subjective feel — atmosphere, emotion, and visual coherence — into structured evaluation and tight feedback loops.<br>
+  把氛围、情绪与真实感这类主观判断，拆解成可对照、可复验的质量标准与反馈闭环。
+- **Multi-Agent Orchestration & Compounding Knowledge · 多智能体协作与经验复利**<br>
+  Designing roles, rules, memory, and review gates so AI systems converge on human intent and turn daily thinking into reusable assets.<br>
+  探索角色分工、规则约束、长期记忆与审查机制，让多个 AI 稳定贴近人的判断，把日常思考与经验沉淀成可复用的体系。
